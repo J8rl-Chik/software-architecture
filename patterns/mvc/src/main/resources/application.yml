@@ -1,0 +1,9 @@
+server:
+  # 인증이 없는 예제이므로 이 PC에서만 접속할 수 있게 한다.
+  address: localhost
+
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/study
+    username: ${DB_USER}
+    password: ${DB_PASSWORD}
